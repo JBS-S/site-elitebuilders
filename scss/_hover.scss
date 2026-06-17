@@ -1,0 +1,153 @@
+@use "sass:math";
+@use "_mixins.scss" as *;
+
+// ====ЗАГОТОВКА ХЕДЕР ОТ ЦЕНТРА==
+//    .header__link {
+//       position: relative;
+//    }
+//    .header__link::before {
+//       content: " ";
+//       position: absolute;
+//       block-size: toRem(2);
+//       inline-size: 0;
+//       background-color: #fff;
+//       inset-block-end: toRem(-5);
+//       inset-inline-start: 50%;
+//       will-change: transform, transleteX;
+//       transform: translateX(-50%);
+//       transition: inline-size 0.5s;
+//    }
+//    .header__link:hover::before {
+//       inline-size: 100%;
+//    }
+
+// ====ЗАГОТОВКА ХЕДЕР ОТ КРАЯ==
+
+// .body-houses__link {
+//    position: relative;
+// }
+// .body-houses__link::before {
+//    content: " ";
+//    position: absolute;
+//    block-size: toRem(2);
+//    inline-size: 0;
+//    background-color: #000000;
+//    inset-block-end: toRem(-5);
+//    inset-inline-start: 0;
+//    transition: inline-size 0.5s;
+// }
+// .body-houses__link:hover::before {
+//    inline-size: 100%;
+// }
+
+//==========УБРАТЬ АРТЕФАКТ ПРИ SCALE====
+
+// .logo:hover {
+//    transform: translateZ(0) scale(1.1);
+// }
+
+// .logo {
+//    transform: translateZ(0) scale(1);
+//    transform-origin: center;
+//    will-change: transform;
+//    transition: transform 0.4s ease;
+// }
+
+//=======================================================================================================================================
+
+@media (any-hover: hover) and (any-pointer: fine) {
+   .menu__link {
+      position: relative;
+   }
+   .menu__link::before {
+      content: " ";
+      position: absolute;
+      block-size: toRem(2);
+      inline-size: 0;
+      background-color: #000000;
+      inset-block-end: toRem(-5);
+      inset-inline-start: 50%;
+      will-change: transform, transleteX;
+      transform: translateX(-50%);
+      transition: inline-size 0.5s;
+   }
+   .menu__link:hover::before {
+      inline-size: 100%;
+   }
+
+   .logo:hover {
+      transform: translateZ(0) scale(1.1);
+   }
+   .search-actions-header__toggle:hover::before {
+      transform: translateZ(0) scale(1.1);
+   }
+
+   .contact-btn:hover {
+      background-color: #2a2a2a;
+   }
+
+   .content-footer__link {
+      position: relative;
+   }
+   .content-footer__link::before {
+      content: " ";
+      position: absolute;
+      block-size: toRem(2);
+      inline-size: 0;
+      background-color: #ffffff;
+      inset-block-end: toRem(-5);
+      inset-inline-start: 0;
+      transition: inline-size 0.5s;
+   }
+   .content-footer__link:hover::before {
+      inline-size: 100%;
+   }
+
+   .social-footer__link:hover::before {
+      transform: translateZ(0) scale(1.2);
+   }
+
+   .media-hero__action:hover,
+   .hero__button--icon-arrow:hover,
+   .advantages__link:hover,
+   .contact__button:hover,
+   .button:hover {
+      background-color: #212121;
+   }
+   .media-hero__action:hover::before,
+   .hero__button--icon-arrow:hover::before,
+   .advantages__link:hover::before,
+   .contact__button:hover::before,
+   .button:hover::before {
+      transform: rotate(45deg);
+   }
+   .item-features:hover {
+      background-color: #f9773b;
+   }
+
+   .item-features:hover .item-features__link:hover {
+      color: #fff;
+   }
+
+   .item-project:hover {
+      background-color: #2a2a2a;
+   }
+   .item-project:hover .item-project__link:hover {
+      color: #ababab;
+   }
+
+   .spollers__item:hover {
+      background-color: #e6e6e6;
+   }
+
+   .item-reviews:hover {
+      cursor: grab;
+   }
+}
+
+//========================================================================================================================================
+
+@media (any-hover: none), (any-pointer: coarse) {
+}
+
+//=======================================================================================================================================

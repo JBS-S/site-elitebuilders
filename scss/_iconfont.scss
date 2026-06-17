@@ -1,0 +1,80 @@
+@font-face {
+   font-family: "iconfont";
+   src: url("../fonts/iconfonts/iconfont.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+   font-display: block;
+}
+
+[class*="--icon-"]::before {
+   content: "";
+   font-family: "iconfont" !important;
+   font-style: normal;
+   font-weight: normal;
+   font-variant: normal;
+   text-transform: none;
+   line-height: 1;
+   /* Better Font Rendering =========== */
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+}
+
+//========================================================================================
+
+:root {
+   --icon-s-yt: "\f000";
+   --icon-s-x: "\f001";
+   --icon-star: "\f002";
+   --icon-s-inst: "\f003";
+   --icon-search: "\f004";
+   --icon-project-management: "\f005";
+   --icon-plus: "\f006";
+   --icon-general-contracting: "\f007";
+   --icon-design-build: "\f008";
+   --icon-cross: "\f009";
+   --icon-arrow: "\f00a";
+}
+
+[class*="--icon-s-yt"]:before {
+   content: var(--icon-s-yt);
+}
+
+[class*="--icon-s-x"]:before {
+   content: var(--icon-s-x);
+}
+
+[class*="--icon-star"]:before {
+   content: var(--icon-star);
+}
+
+[class*="--icon-s-inst"]:before {
+   content: var(--icon-s-inst);
+}
+
+[class*="--icon-search"]::before {
+   content: var(--icon-search);
+}
+
+[class*="--icon-project-management"]:before {
+   content: var(--icon-project-management);
+}
+
+[class*="--icon-plus"]:before {
+   content: var(--icon-plus);
+}
+
+[class*="--icon-general-contracting"]:before {
+   content: var(--icon-general-contracting);
+}
+
+[class*="--icon-design-build"]:before {
+   content: var(--icon-design-build);
+}
+
+[class*="--icon-arrow"]:before {
+   content: var(--icon-arrow);
+}
+
+[class*="--icon-cross"]:before {
+   content: var(--icon-cross);
+}

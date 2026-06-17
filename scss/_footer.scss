@@ -1,0 +1,170 @@
+@use "sass:math";
+@use "_mixins.scss" as *;
+
+//========================================================================================================================================
+.footer {
+   color: #fff;
+   padding-block-end: toRem(20);
+
+   &__container {
+   }
+
+   &__inner {
+      background-color: #000;
+      border-radius: toRem(32);
+      padding-inline: toRem(34);
+      padding-block: toRem(86);
+      position: relative;
+   }
+
+   &__content {
+      margin-block-end: toRem(34);
+   }
+
+   &__bottom {
+   }
+
+   &__social {
+   }
+}
+
+.content-footer {
+   &__container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: toRem(20);
+   }
+
+   &__title {
+      font-size: toRem(14);
+      line-height: 1.43;
+      letter-spacing: -0.02em;
+   }
+
+   &__menus {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      column-gap: toRem(72);
+      row-gap: toRem(10);
+   }
+
+   &__item {
+   }
+
+   &__link {
+      font-size: toRem(14);
+      line-height: 1.43;
+      letter-spacing: -0.02em;
+   }
+}
+.bottom-footer {
+   &__container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: toRem(20);
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   &__copy {
+      font-size: toRem(12);
+      line-height: 1.4;
+      letter-spacing: -0.03em;
+   }
+}
+
+.social-footer {
+   position: absolute;
+   inset-inline-end: 0;
+   inset-block-end: 0;
+   background-color: #fff;
+   padding-block-start: toRem(10);
+   padding-inline-start: toRem(10);
+   border-radius: toRem(10) toRem(0);
+   &__list {
+      display: flex;
+      gap: toRem(16);
+   }
+
+   &__item {
+      flex: 0 0 toRem(32);
+      border-radius: toRem(10);
+
+      background-color: #000;
+   }
+
+   &__item--icon-yt {
+   }
+
+   &__link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 100%;
+      block-size: 100%;
+      padding: toRem(8);
+      transform: translateZ(0) scale(1);
+      transform-origin: center;
+      will-change: transform;
+      transition: transform 0.4s ease;
+   }
+
+   &__item--icon-inst {
+   }
+
+   &__item--icon-x {
+   }
+}
+
+//========================================================================================================================================
+
+//========================================================================================================================================
+
+//========================================================================================================================================
+
+//====================================================================================================================================================
+
+@media (max-width: toEm($pc)) {
+}
+
+//========================================================================================================================================
+
+@media (max-width: toEm($tablet)) {
+   .bottom-footer {
+      &__container {
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+      }
+
+      &__copy {
+      }
+   }
+   .footer {
+      &__inner {
+         padding-inline: toRem(30);
+         padding-block: toRem(50);
+      }
+   }
+}
+
+//========================================================================================================================================
+
+@media (max-width: toEm($mobile)) {
+   .content-footer {
+      &__title {
+         text-align: center;
+         text-wrap: balance;
+      }
+   }
+}
+
+//========================================================================================================================================
+
+@media (max-width: toEm($mobileSmall)) {
+}
+
+//========================================================================================================================================

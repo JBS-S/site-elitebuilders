@@ -1,0 +1,68 @@
+@use "sass:math";
+@use "_reset.scss";
+@use "_fonts.scss";
+@use "_iconfont.scss";
+@use "_mixins.scss" as *;
+@use "_hover.scss";
+// Parts
+@use "_components.scss";
+@use "_header.scss";
+@use "_footer.scss";
+// Pages
+@use "_home.scss";
+
+//========================================================================================================================================
+
+html {
+   scroll-behavior: smooth;
+}
+
+//========================================================================================================================================
+
+.wrapper {
+   min-height: 100%;
+   overflow: clip;
+   display: flex;
+   flex-direction: column;
+}
+
+.wrapper > main {
+   flex-grow: 1;
+}
+
+//========================================================================================================================================
+
+[class*="__container"] {
+   max-width: toRem($containerWidth);
+   padding-inline: toRem(math.div($containerPadding, 2));
+   margin: 0 auto;
+}
+
+//========================================================================================================================================
+
+body {
+   font-family: "Inter", sans-serif;
+   font-weight: 500;
+   color: #000;
+   &.scroll-lock {
+      overflow: hidden;
+      touch-action: none;
+      overscroll-behavior: none;
+   }
+}
+
+section[id] {
+   scroll-margin-top: toRem(105);
+}
+//========================================================================================================================================
+@media (prefers-reduced-motion: reduce) {
+   html {
+      scroll-behavior: auto;
+   }
+}
+
+@media (max-width: toEm($mobile)) {
+   section[id] {
+      scroll-margin-top: toRem(150);
+   }
+}

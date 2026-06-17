@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Plus%20Jakarta%20Sans:wght@700&display=swap" rel="stylesheet">
+   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/style.css">
+   <title>Elitebuilders</title>
+</head>
+
+<body>
+   <div class="wrapper">
+      <header class="header">
+         <div class="header__container">
+            <a class="logo" href="#">
+               <img class="logo__image" src="img/logo.svg" alt="" aria-hidden="true">
+               <span>Elitebuilders</span>
+            </a>
+            <nav class="menu">
+               <ul class="menu__list">
+                  <li class="menu__item">
+                     <a class="menu__link" href="index.html">Home</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#about">About</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#services">Services</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#projects">Projects</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#">Locations</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#">Blog</a>
+                  </li>
+                  <li class="menu__item">
+                     <a class="menu__link" href="#contact">Contact</a>
+                  </li>
+                  <li class="menu__item menu__item--mobile">
+                     <button class="menu__contact contact-btn" type="button">Contact</button>
+                  </li>
+               </ul>
+            </nav>
+            <div class="header__actions actions-header">
+               <div class="actions-header__search search-actions-header">
+                  <form class="search-actions-header__form" action="#" method="get">
+                     <input class="search-actions-header__input" type="text" placeholder="Search..." name="form[]" autocomplete="off">
+                     <button class="search-actions-header__toggle search-actions-header__toggle--icon-search" type="button" aria-expanded="false">
+                     </button>
+                  </form>
+               </div>
+               <button class="actions-header__contact contact-btn" type="button">Contact</button>
+               <button class="icon-menu" type="button" aria-label="Open menu">
+                  <span></span>
+               </button>
+            </div>
+         </div>
+      </header>
+      <main class="page">
+         <section class="page__hero hero">
+            <div class="hero__container">
+               <div class="hero__content">
+                  <h1 class="hero__title title title--big">Building excellence One project at a time</h1>
+                  <div class="hero__text">
+                     <p>Elite Builders, delivers top tier commercial construction services across Miami, turning blueprints into reality with precision and expertise.</p>
+                  </div>
+                  <div class="hero__actions">
+                     <a class="hero__button hero__button--icon-arrow" href="#">Start project</a>
+                     <a class="hero__button hero__button--link" href="#">Get a free consultation</a>
+                  </div>
+                  <ul class="hero__stats stats-hero">
+                     <li class="stats-hero__item">
+                        <div class="stats-hero__value">500+</div>
+                        <div class="stats-hero__label">Project completed</div>
+                     </li>
+                     <li class="stats-hero__item">
+                        <div class="stats-hero__value">100+</div>
+                        <div class="stats-hero__label">Professionals</div>
+                     </li>
+                     <li class="stats-hero__item">
+                        <div class="stats-hero__value">2M+</div>
+                        <div class="stats-hero__label">Sq Ft built</div>
+                     </li>
+                  </ul>
+               </div>
+               <div class="hero__media media-hero">
+                  <div class="media-hero__picture">
+                     <div class="media-hero__badge">Elite <br>Builders <b>Inc.</b></div>
+                     <img class="media-hero__image" src="img/hero/hero-image.avif" alt="Construction worker wearing helmet and safety vest on site" loading="lazy">
+                     <button class="media-hero__action button media-hero__action--icon-arrow" type="button" aria-label="View project">
+                     </button>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section id="about" class="page__about about">
+            <div class="about__container">
+               <div class="about__inner">
+                  <h2 class="about__title">About us</h2>
+                  <div class="about__text">
+                     <p> With over 20 years of experience, Elite Builders Inc. is a premier commercial construction company, known for delivering high-quality, innovative, and sustainable projects. From office spaces to large-scale commercial developments, we ensure excellence in every build.</p>
+                  </div>
+                  <a class="about__action button about__action--icon-arrow" href="#" aria-label="Read more">
+                  </a>
+               </div>
+            </div>
+         </section>
+         <section id="services" class="page__features features">
+            <div class="features__container">
+               <h2 class="features__title title">Our expertise in commercial construction</h2>
+               <div class="features__items">
+                  <div class="features__item item-features">
+                     <div class="item-features__picture">
+                        <img class="item-features__image" src="img/icons/general-contracting.svg" alt=" general contracting icon" loading="lazy">
+                     </div>
+                     <h3 class="item-features__title">General contracting</h3>
+                     <div class="item-features__text">
+                        <p>We manage the entire construction process, ensuring every project is completed on time, within budget, and to the highest standards.</p>
+                     </div>
+                     <a class="item-features__link" href="#">Learn more</a>
+                     <a class="item-features__action button item-features__action--icon-arrow" href="#" aria-label="Read more">
+                     </a>
+                  </div>
+                  <div class="features__item item-features ">
+                     <div class="item-features__picture">
+                        <img class="item-features__image" src="img/icons/design-build.svg" alt="design build icon" loading="lazy">
+                     </div>
+                     <h3 class="item-features__title">Design & build</h3>
+                     <div class="item-features__text">
+                        <p>Our integrated design & build approach streamlines construction by handling architectural planning and a smooth workflow from concept to completion.</p>
+                     </div>
+                     <a class="item-features__link" href="#">Learn more</a>
+                     <a class="item-features__action button item-features__action--icon-arrow" href="#" aria-label="Read more">
+                     </a>
+                  </div>
+                  <div class="features__item item-features  ">
+                     <div class="item-features__picture">
+                        <img class="item-features__image" src="img/icons/project-management.svg" alt="project management icon" loading="lazy">
+                     </div>
+                     <h3 class="item-features__title">Project management</h3>
+                     <div class="item-features__text">
+                        <p>We take charge of every detail, from budgeting and scheduling to risk management and quality control.</p>
+                     </div>
+                     <a class="item-features__link" href="#">Learn more</a>
+                     <a class="item-features__action button item-features__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section id="projects" class="page__projects projects">
+            <div class="projects__container">
+               <div class="projects__inner">
+                  <h2 class="projects__title title">Proven results in commercial construction</h2>
+                  <div class="projects__items">
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/oceanview-plaza.avif" alt="Oceanview Plaza office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Oceanview Plaza</h3>
+                        <div class="item-project__text">
+                           <p>A coastal office complex space with glass exteriors and ocean views.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/skyline-tower.avif" alt="skyline tower office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Skyline Tower</h3>
+                        <div class="item-project__text">
+                           <p>A 35-story business hub with modern workspaces and a rooftop garden.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/vertex-center.avif" alt="vertex center office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Vertex Center</h3>
+                        <div class="item-project__text">
+                           <p>A 24-story smart office tower with panoramic city views for high-end enterprises.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/summit-plaza.avif" alt="summit plaza office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Summit Plaza</h3>
+                        <div class="item-project__text">
+                           <p>A modern business hub with sleek architecture and open spaces.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/harbor-point.avif" alt="harbor point office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Harbor Point</h3>
+                        <div class="item-project__text">
+                           <p>A waterfront office complex with luxury interiors and smart systems.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                     <article class="projects__item item-project">
+                        <div class="item-project__picture">
+                           <img class="item-project__image" src="img/projects/apex-tower.avif" alt="apex tower office building" loading="lazy">
+                        </div>
+                        <h3 class="item-project__title">Apex Tower</h3>
+                        <div class="item-project__text">
+                           <p>A high-rise office space with cutting-edge design and smart tech.</p>
+                        </div>
+                        <a class="item-project__link" href="#">Learn more</a>
+                        <a class="item-project__action button item-project__action--icon-arrow" href="#" aria-label="Read more"> </a>
+                     </article>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section class="page__advantages advantages">
+            <div class="advantages__container">
+               <div class="advantages__content">
+                  <h2 class="advantages__title title">Why businesses trust elite builders Inc.?</h2>
+                  <div class="advantages__text">
+                     <p>With 20+ years of industry experience, we deliver high-quality, on-time, and cost-effective construction solutions. Our team is licensed, insured, and committed to excellence, ensuring every project meets the highest standards of safety and craftsmanship.</p>
+                  </div>
+                  <a class="advantages__link advantages__link--icon-arrow" href="#">Start your project </a>
+               </div>
+               <div class="advantages__spollers spollers">
+                  <details class="spollers__item">
+                     <summary class="spollers__title spollers__title--icon-plus">20+ Years of construction experience</summary>
+                     <div class="spollers__text">
+                        <p>Content... </p>
+                     </div>
+                  </details>
+                  <details class="spollers__item" open>
+                     <summary class="spollers__title spollers__title--icon-plus">On-time & budget-friendly execution</summary>
+                     <div class="spollers__text">
+                        <p>We prioritize efficient planning and cost-effective solutions to meet deadlines without exceeding budgets.</p>
+                     </div>
+                  </details>
+                  <details class="spollers__item">
+                     <summary class="spollers__title spollers__title--icon-plus">Licensed, insured, and industry-certified</summary>
+                     <div class="spollers__text">
+                        <p>Content...</p>
+                     </div>
+                  </details>
+                  <details class="spollers__item">
+                     <summary class="spollers__title spollers__title--icon-plus">Sustainable & modern building practices</summary>
+                     <div class="spollers__text">
+                        <p> Content...</p>
+                     </div>
+                  </details>
+               </div>
+            </div>
+         </section>
+         <section class="page__reviews reviews">
+            <div class="reviews__container">
+               <h2 class="visually-hidden">reviews</h2>
+               <div class="reviews__slider slider-reviews swiper">
+                  <div class="slider-reviews__wrapper swiper-wrapper">
+                     <div class="slider-reviews__slide swiper-slide">
+                        <article class="item-reviews">
+                           <div class="item-reviews__picture">
+                              <img class="item-reviews__image" src="img/reviews/reviews-image.webp" alt="Modern glass office building at sunset with landscaped walkway and pedestrians" loading="lazy">
+                           </div>
+                           <div class="item-reviews__content">
+                              <div class="item-reviews__head">
+                                 <form class="item-reviews__rating rating" action="#" method="get" enctype="multipart/form-data">
+                                    <div class="rating__items">
+                                       <input class="rating__item" checked="" type="radio" name="rating" value="5">
+                                       <input class="rating__item" type="radio" name="rating" value="4">
+                                       <input class="rating__item" type="radio" name="rating" value="3">
+                                       <input class="rating__item" type="radio" name="rating" value="2">
+                                       <input class="rating__item" type="radio" name="rating" value="1">
+                                    </div>
+                                 </form>
+                                 <div class="item-reviews__counter">
+                                 </div>
+                              </div>
+                              <h3 class="item-reviews__title">Reliable, Efficient, and On-Time!</h3>
+                              <div class="item-reviews__text">
+                                 <p>Elite Builders Inc. exceeded our expectations! Their attention to detail and efficiency made our new headquarters a reality on time and within budget.</p>
+                              </div>
+                              <figure class="item-reviews__author author-reviews">
+                                 <div class="author-reviews__picture">
+                                    <img class="author-reviews__avatar" src="img/reviews/avatar-review.webp" alt="author avatar">
+                                 </div>
+                                 <figcaption class="author-reviews__body">
+                                    <h4 class="author-reviews__title">Emily Foster </h4>
+                                    <div class="author-reviews__type">Director, Bennett Retail Group</div>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </article>
+                     </div>
+                     <div class="slider-reviews__slide swiper-slide">
+                        <article class="item-reviews">
+                           <div class="item-reviews__picture">
+                              <img class="item-reviews__image" src="img/reviews/reviews-image.webp" alt="Modern glass office building at sunset with landscaped walkway and pedestrians" loading="lazy">
+                           </div>
+                           <div class="item-reviews__content">
+                              <div class="item-reviews__head">
+                                 <form class="item-reviews__rating rating" action="#" method="get" enctype="multipart/form-data">
+                                    <div class="rating__items">
+                                       <input class="rating__item" checked="" type="radio" name="rating" value="5">
+                                       <input class="rating__item" type="radio" name="rating" value="4">
+                                       <input class="rating__item" type="radio" name="rating" value="3">
+                                       <input class="rating__item" type="radio" name="rating" value="2">
+                                       <input class="rating__item" type="radio" name="rating" value="1">
+                                    </div>
+                                 </form>
+                                 <div class="item-reviews__counter">
+                                 </div>
+                              </div>
+                              <h3 class="item-reviews__title">Reliable, Efficient, and On-Time!</h3>
+                              <div class="item-reviews__text">
+                                 <p>Elite Builders Inc. exceeded our expectations! Their attention to detail and efficiency made our new headquarters a reality on time and within budget.</p>
+                              </div>
+                              <figure class="item-reviews__author author-reviews">
+                                 <div class="author-reviews__picture">
+                                    <img class="author-reviews__avatar" src="img/reviews/avatar-review.webp" alt="author avatar" loading="lazy">
+                                 </div>
+                                 <figcaption class="author-reviews__body">
+                                    <h4 class="author-reviews__title">Emily Foster </h4>
+                                    <div class="author-reviews__type">Director, Bennett Retail Group</div>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </article>
+                     </div>
+                     <div class="slider-reviews__slide swiper-slide">
+                        <article class="item-reviews">
+                           <div class="item-reviews__picture">
+                              <img class="item-reviews__image" src="img/reviews/reviews-image.webp" alt="Modern glass office building at sunset with landscaped walkway and pedestrians" loading="lazy">
+                           </div>
+                           <div class="item-reviews__content">
+                              <div class="item-reviews__head">
+                                 <form class="item-reviews__rating rating" action="#" method="get" enctype="multipart/form-data">
+                                    <div class="rating__items">
+                                       <input class="rating__item" checked="" type="radio" name="rating" value="5">
+                                       <input class="rating__item" type="radio" name="rating" value="4">
+                                       <input class="rating__item" type="radio" name="rating" value="3">
+                                       <input class="rating__item" type="radio" name="rating" value="2">
+                                       <input class="rating__item" type="radio" name="rating" value="1">
+                                    </div>
+                                 </form>
+                                 <div class="item-reviews__counter">
+                                 </div>
+                              </div>
+                              <h3 class="item-reviews__title">Reliable, Efficient, and On-Time!</h3>
+                              <div class="item-reviews__text">
+                                 <p>Elite Builders Inc. exceeded our expectations! Their attention to detail and efficiency made our new headquarters a reality on time and within budget.</p>
+                              </div>
+                              <figure class="item-reviews__author author-reviews">
+                                 <div class="author-reviews__picture">
+                                    <img class="author-reviews__avatar" src="img/reviews/avatar-review.webp" alt="author avatar" loading="lazy">
+                                 </div>
+                                 <figcaption class="author-reviews__body">
+                                    <h4 class="author-reviews__title">Emily Foster </h4>
+                                    <div class="author-reviews__type">Director, Bennett Retail Group</div>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </article>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section id="contact" class="page__contact contact">
+            <div class="contact__container">
+               <div class="contact__content">
+                  <h2 class="contact__title title">Let’s build something great together!</h2>
+                  <div class="contact__text">
+                     <p>Get in touch with us for a consultation or quote on your next commercial project.</p>
+                  </div>
+               </div>
+               <form class="contact__form" action="#" method="get" enctype="multipart/form-data">
+                  <div class="contact__items">
+                     <div class="contact__item">
+                        <label class="contact__label" for="name">Name</label>
+                        <input class="contact__input" type="text" placeholder="Michael Carter" name="form[]" autocomplete="off" id="name" required>
+                     </div>
+                     <div class="contact__item">
+                        <label class="contact__label" for="email">Email</label>
+                        <input class="contact__input" type="email" placeholder="michaelcarter@gmail.com" name="form[]" autocomplete="on" id="email" required>
+                     </div>
+                     <div class="contact__item">
+                        <label class="contact__label" for="phone">Phone</label>
+                        <input class="contact__input" type="tel" placeholder="+1 650 213 7379" name="form[]" autocomplete="off" id="phone" required>
+                     </div>
+                     <div class="contact__item">
+                        <label class="contact__label" for="message">Message</label>
+                        <textarea class="contact__textarea" name="form[]" id="message" required placeholder="Tell us about your project needs..."></textarea>
+                     </div>
+                  </div>
+                  <button class="contact__button contact__button--icon-arrow" type="submit">Submit</button>
+               </form>
+            </div>
+         </section>
+      </main>
+      <footer class="footer">
+         <div class="footer__container">
+            <div class="footer__inner">
+               <div class="footer__content content-footer">
+                  <div class="content-footer__container">
+                     <h3 class="content-footer__title">Building the future with excellence</h3>
+                     <ul class="content-footer__menus">
+                        <li class="content-footer__item">
+                           <a class="content-footer__link" href="#">About</a>
+                        </li>
+                        <li class="content-footer__item">
+                           <a class="content-footer__link" href="#">Services</a>
+                        </li>
+                        <li class="content-footer__item">
+                           <a class="content-footer__link" href="#">Projects</a>
+                        </li>
+                        <li class="content-footer__item">
+                           <a class="content-footer__link" href="#">Tools & resources</a>
+                        </li>
+                        <li class="content-footer__item">
+                           <a class="content-footer__link" href="#">Contact</a>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="footer__bottom bottom-footer">
+                  <div class="bottom-footer__container">
+                     <a class="logo logo--white" href="#">
+                        <img class="logo__image logo__image--white" src="img/logo-white.svg" alt="" aria-hidden="true">
+                        <span>Elitebuilders</span>
+                     </a>
+                     <div class="bottom-footer__copy">Copyright © 2024 Elite Builders Inc. | All Rights Reserved</div>
+                  </div>
+               </div>
+               <div class="footer__social social-footer">
+                  <ul class="social-footer__list ">
+                     <li class="social-footer__item">
+                        <a class="social-footer__link social-footer__link--icon-s-yt" href="#"></a>
+                     </li>
+                     <li class="social-footer__item">
+                        <a class="social-footer__link social-footer__link--icon-s-inst" href="#"></a>
+                     </li>
+                     <li class="social-footer__item">
+                        <a class="social-footer__link social-footer__link--icon-s-x" href="#"></a>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </footer>
+   </div>
+   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   <script src="js/script.js"></script>
+</body>
+
+</html>
